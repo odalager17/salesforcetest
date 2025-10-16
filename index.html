@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Prueba de Embedded Messaging - Caja Real del Potosí</h2>
+
+    <script type='text/javascript'>
+        function initEmbeddedMessaging() {
+            try {
+                embeddedservice_bootstrap.settings.language = 'es_MX'; // For example, enter 'en' or 'en-US'
+    
+                embeddedservice_bootstrap.init(
+                    '00D3K0000008qVR',
+                    'Caja_Real_del_Potos_EW',
+                    'https://cajarealdelpotosi--devfwy.sandbox.my.site.com/ESWCajaRealdelPotosEW1754438778170',
+                    {
+                        scrt2URL: 'https://cajarealdelpotosi--devfwy.sandbox.my.salesforce-scrt.com'
+                    }
+                );
+            } catch (err) {
+                console.error('Error loading Embedded Messaging: ', err);
+            }
+        };
+    </script>
+	<script type='text/javascript' src='https://cajarealdelpotosi--devfwy.sandbox.my.site.com/ESWCajaRealdelPotosEW1754438778170/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
+</body>
+</html>
